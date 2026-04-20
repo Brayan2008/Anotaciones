@@ -120,7 +120,9 @@ Los "{}" son parametros, donde deberas poner un valor, mientras que los "()" son
 
     ``` cmd
     bmaster(config)# interface vlan {numero_vlan}
-    bmaster(config-if)# 
+    bmaster(config-if)# ip address {ip_vlan} {mascara_vlan}
+    bmaster(config-if)# no shutdown
+    bmaster(config-if)# exit
     ```
 
 #### Ver VLAN's creadas
@@ -129,6 +131,18 @@ Los "{}" son parametros, donde deberas poner un valor, mientras que los "()" son
 bmaster# show vlan brief
 ```
 
+
+#### Ver puertos y vlan
+
+``` cmd
+bmaster# show running-config
+```
+
+#### Hacer "ping" a una VLAN desde la terminal
+
+``` cmd
+bmaster# ping {ip_vlan}
+```
 
 ##### Si es que es el mismo pdf que vi, las subredes son estas:
 
